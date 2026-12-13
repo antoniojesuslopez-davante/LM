@@ -20,7 +20,7 @@ Abre en VS Code la carpeta que contiene index.html y estilos.css. Carga index.ht
 
 En [W3Schools · Position](https://www.w3schools.com/css/css_positioning.asp) abre un ejemplo con **Try it Yourself**. Cambia relative por static en el contenedor de un elemento absoluto. Predice el resultado antes de ejecutar.
 
-## 12–30 min · Programa con el profesor
+## 12–30 min
 
 ### 1. Menú horizontal · 7 min
 
@@ -54,7 +54,7 @@ Desplázate hacia abajo. Si no tienes suficiente recorrido, reduce la altura de 
 
 **Ayuda** · [Float](https://www.w3schools.com/css/css_float.asp) · [Sombras](https://www.w3schools.com/css/css3_shadows.asp) · [Transiciones](https://www.w3schools.com/css/css3_transitions.asp)
 
-## Ampliación · Solo si lo indica el profesor
+## Ampliación
 
 5. **55–65 min · Cabecera y lectura.** Crea un degradado con dos colores oscuros y aplica text-shadow al h1. Distribuye .texto en dos columnas con 32 px de separación y una línea divisoria. El título debe seguir ocupando todo el ancho.
 6. **65–75 min · Aviso animado.** Con [@keyframes](https://www.w3schools.com/css/css3_animations.asp), inclina el sello de la segunda tarjeta 9 grados a mitad del recorrido. Debe volver a su posición inicial y repetir el ciclo de un segundo dos veces al recargar.
