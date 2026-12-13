@@ -1,0 +1,8 @@
+section a:hover {
+    background-color: #d7ebff;
+}
+
+section a:focus {
+    outline: 3px solid #174e87;
+    outline-offset: 3px;
+}

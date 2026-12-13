@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jornadas tecnológicas</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <h1>Jornadas tecnológicas</h1>
+    <nav aria-label="Secciones">
+      <ul>
+        <li><a href="#programa">Programa</a></li>
+        <li><a href="#inscripcion">Inscripción</a></li>
+        <li><a href="#requisitos">Requisitos</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="programa">
+      <h2>Programa</h2>
+      <table>
+        <caption>Horario de talleres</caption>
+        <thead>
+          <tr><th scope="col">Hora</th><th scope="col">Actividad</th>
+              <th scope="col">Aula</th><th scope="col" class="precio">Precio</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>09:00</td><td>Montaje de un PC</td><td>A01</td><td class="precio">5 €</td></tr>
+          <tr><td>10:00</td><td>Crea tu primera web</td><td>A02</td><td class="precio">0 €</td></tr>
+          <tr><td>11:30</td><td>Redes en el aula</td><td>A01</td><td class="precio">3 €</td></tr>
+          <tr><td>12:30</td><td>Laboratorio Linux</td><td>A03</td><td class="precio">4 €</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section id="inscripcion">
+      <h2>Inscripción</h2>
+      <form action="#inscripcion" method="get">
+        <fieldset>
+          <legend>Datos de inscripción</legend>
+          <label for="nombre">Nombre</label>
+          <input id="nombre" name="nombre" required>
+          <label for="correo">Correo</label>
+          <input id="correo" name="correo" type="email" required>
+          <label for="taller">Taller</label>
+          <select id="taller" name="taller" required>
+            <option value="">Elige un taller</option>
+            <option>Montaje de un PC</option>
+            <option>Crea tu primera web</option>
+            <option>Redes en el aula</option>
+            <option>Laboratorio Linux</option>
+          </select>
+          <button type="submit">Comprobar inscripción</button>
+        </fieldset>
+      </form>
+    </section>
+    <section id="requisitos">
+      <h2>Requisitos</h2>
+      <ul>
+        <li>Traer portátil.</li>
+        <li>Llevar cargador.</li>
+        <li>Llegar diez minutos antes.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f3f6f5; color: #173144; font: 1rem/1.6 Arial, sans-serif; }
+main, header, footer { max-width: 960px; margin: auto; padding: 24px; }
+header { background: #15435b; color: white; }
+a { color: #075969; }
+footer { padding-bottom: 90px; }
+nav ul { margin: 0; padding: 0; list-style: none; background: #102c3c; }
+nav a { display: block; padding: 12px 16px; color: white; text-decoration: none; }
+nav a:hover, nav a:focus-visible { background: #096960; }
+.ruta { padding: 48px 20px 24px; background: white; border: 1px solid #c5d5d4; }
+.ruta h3 { margin: 0; }
+.sello { background: #ffd477; padding: 2px 10px; }
+.volver { padding: 10px; background: #123849; color: white; z-index: 5; }
+.sello { border-radius: 20px; }
+.ruta { margin-bottom: 20px; }
+
+/* Añade aquí las reglas del taller */

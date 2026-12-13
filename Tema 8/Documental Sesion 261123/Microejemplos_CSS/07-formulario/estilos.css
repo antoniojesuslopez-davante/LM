@@ -1,0 +1,17 @@
+label {
+    display: block;
+    margin-top: 8px;
+}
+
+input {
+    padding: 6px;
+}
+
+input[type="email"] {
+    border: 2px solid #16776c;
+}
+
+input:focus {
+    outline: 3px solid #174e87;
+    outline-offset: 2px;
+}

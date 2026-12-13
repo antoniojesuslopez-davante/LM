@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Banco de material · 1.º DAM</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <main class="panel">
+    <header>
+      <p class="sede">Mediateca · Aula 12</p>
+      <h1>Banco de material</h1>
+      <p class="intro">Elige un equipo para tu proyecto y comprueba las unidades disponibles antes de reservar.</p>
+    </header>
+    <table>
+      <caption>Inventario de hoy</caption>
+      <thead><tr><th scope="col">Equipo</th><th scope="col">Plazo</th><th scope="col">Libres</th></tr></thead>
+      <tbody>
+        <tr><td>Micrófono</td><td>2 días</td><td>3</td></tr>
+        <tr class="agotado"><td>Trípode</td><td>3 días</td><td>0</td></tr>
+        <tr><td>Tableta gráfica</td><td>1 día</td><td>2</td></tr>
+        <tr><td>Cámara</td><td>2 días</td><td>1</td></tr>
+        <tr class="agotado"><td>Grabadora</td><td>1 día</td><td>0</td></tr>
+      </tbody>
+    </table>
+    <h2>Condiciones de préstamo</h2>
+    <ul class="normas">
+      <li>Presenta tu carné de estudiante.</li>
+      <li>Revisa el estado del equipo al recogerlo.</li>
+      <li>Devuelve todos los accesorios.</li>
+    </ul>
+    <a href="#reserva">Consultar cómo reservar</a>
+    <p id="reserva">Indica el equipo y tu grupo en el mostrador de la mediateca.</p>
+  </main>
+</body>
+</html>

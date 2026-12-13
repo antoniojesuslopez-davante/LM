@@ -1,0 +1,16 @@
+table {
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #8a9bad;
+    padding: 6px 12px;
+}
+
+tbody > tr:nth-child(even) {
+    background-color: #eef4fa;
+}
+
+tbody > tr:hover {
+    background-color: #d7ebff;
+}

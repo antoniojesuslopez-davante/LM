@@ -1,0 +1,9 @@
+section p {
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+.aviso {
+    color: #174e87;
+    font-weight: bold;
+}

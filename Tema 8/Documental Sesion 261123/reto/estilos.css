@@ -1,0 +1,82 @@
+/* Tipografía y caja general */
+body {
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: 1rem;
+  font-family: system-ui, sans-serif;
+  line-height: 1.55;
+  color: #172b44;
+}
+section { margin-block: 2rem; }
+h2::before {
+  content: "";
+  display: inline-block;
+  width: 0.35em;
+  height: 0.8em;
+  margin-right: 0.45em;
+  background-color: #16776c;
+}
+
+/* Navegación y listas */
+nav > ul { list-style-type: none; padding-left: 0; }
+nav li { display: inline-block; margin-right: 1rem; }
+a { color: #174e87; }
+a:hover { background-color: #d7ebff; }
+a:focus, input:focus, select:focus, button:focus {
+  outline: 3px solid #185aa6;
+  outline-offset: 2px;
+}
+#requisitos ul { list-style-type: square; }
+
+/* Tabla */
+#programa table { width: 100%; border-collapse: collapse; }
+#programa caption { text-align: left; font-weight: bold; padding: 0.5rem 0; }
+#programa th, #programa td {
+  border: 1px solid #a6b6c8;
+  padding: 0.45rem;
+  text-align: left;
+}
+#programa thead { background-color: #163453; color: white; }
+#programa .precio { text-align: right; }
+#programa tbody > tr:nth-child(even) { background-color: #eef4fa; }
+#programa tbody > tr:hover { background-color: #d7ebff; }
+
+/* Formulario */
+#inscripcion fieldset {
+  box-sizing: border-box;
+  max-width: 480px;
+  min-inline-size: 0;
+  margin: 1rem 0 0;
+  padding: 16px;
+  border: 1px solid #a6b6c8;
+}
+#inscripcion label { display: block; margin-top: 0.65rem; }
+#inscripcion input, #inscripcion select {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #6e8299;
+  font: inherit;
+}
+#inscripcion input[type="email"] { border-color: #16776c; }
+#inscripcion button {
+  margin-top: 1rem;
+  padding: 0.55rem 0.8rem;
+  font: inherit;
+}
+
+/* Solución del reto */
+#programa caption { caption-side: bottom; }
+.aviso {
+  border-left: 4px solid #16776c;
+  padding: 0.75rem;
+  background-color: #eef4fa;
+}
+.aviso::before {
+  content: "";
+  display: inline-block;
+  width: 0.55em;
+  height: 0.55em;
+  margin-right: 0.55em;
+  background-color: #16776c;
+}
